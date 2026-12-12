@@ -8,14 +8,14 @@ start_time: "15:00"
 time: 12:00 PM PST / 3:00 PM EST 
 duration_minutes: 60
 timezone: "America/New_York"
-place: <a href="https://us06web.zoom.us/meeting/register/5gdlg7mqSlGoKIx8DR6TeA">Zoom Registration</a>
-place_own_line: true
-requires_registration: true
 ---
 
 <h2>Repeatable workflows for networks and scenarios</h2>
 
-<img src="{{ '/img/photos/MTC_scenario.png' | relative_url }}" style="float: right; width: 35%; max-width: 300px; margin: 0 0 1em 1.5em;" alt="MTC network scenario built with Network Wrangler">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RynY0Yi9UKE?si=p6dL1c4-tPZI9ZAN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<hr />
+<strong>Description</strong>
 
 Every agency builds its travel model networks a little differently, often even within one region(!), and projects are often coded more than once with inconsistencies. Scenarios can be hard to reproduce, and workflows are ad hoc: across the field, teams keep re-solving the same network problems on their own (when we solve them at all). Many network tools are also tied to specific travel modeling software.
 
@@ -29,5 +29,5 @@ Every agency builds its travel model networks a little differently, often even w
 <li>We'll finish with how this work connects to <a href="https://zephyrtransport.org/activities/network-standard-and-tools/">GMNS</a>, and what comes next.</li>
 </ul>
 
-Register: You must <a href="https://us06web.zoom.us/meeting/register/5gdlg7mqSlGoKIx8DR6TeA">register in advance</a>. After registering, you'll receive a confirmation email with information about joining the meeting.
 
+Registration was required in advance of the meeting.
