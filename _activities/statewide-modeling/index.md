@@ -33,4 +33,4 @@ Visit [this page]({{ '/activities/statewide-modeling/prior_meetings' | relative_
 
 # Get Involved
 
-If you are interested in joining this group, please...
+If you are interested in joining this group, please email [info@zephyrtransport.org](mailto:info@zephyrtransport.org).
