@@ -1,7 +1,7 @@
 ---
 layout: simple
 img: none
-icon: fa-star
+icon: fa-truck
 category: Activities
 pillars: [community, knowledge]
 order: 61
