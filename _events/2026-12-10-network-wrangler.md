@@ -8,6 +8,7 @@ start_time: "15:00"
 time: 12:00 PM PST / 3:00 PM EST 
 duration_minutes: 60
 timezone: "America/New_York"
+place: <a href="https://drive.google.com/file/d/1Wa78c2NdryfW6QStWMCrok7GBOq1iUHG/view?usp=drive_link">Slides</a>
 ---
 
 <h2>Repeatable workflows for networks and scenarios</h2>
