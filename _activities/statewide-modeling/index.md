@@ -27,9 +27,11 @@ This community is focused on:
  * Representing a coordinated voice for statewide modeling topics in broader venues.
 
 
-# Learn More
+# Meeting Materials
 
-Visit [this page]({{ '/activities/statewide-modeling/prior_meetings' | relative_url }}) for information about upcoming meetings, past meeting materials, and shared resources. 
+Minutes, agendas, and presentations from past subcommittee meetings at the TRB Annual Meeting.
+
+{% include statewide-meeting-tiles.html %}
 
 # Get Involved
 
