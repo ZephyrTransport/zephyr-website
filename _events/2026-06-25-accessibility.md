@@ -9,7 +9,7 @@ duration_minutes: 60
 timezone: "America/New_York"
 hide_calendar_links: true
 place_own_line: true
-place: <br><a href='https://youtu.be/g1abCC_ygjw'>Recording</a> <br><br> <a href='https://drive.google.com/file/d/1jNlAMLXiINLVAz6RBqz_LZ1mwRm_l7UJ/view?usp=share_link'>Presentation</a> <br><br> <a href='https://gitlab.com/osucura/connect_osu'>Training Guide, Tutortial Code, and Data</a>
+place: <br><a href='https://youtu.be/g1abCC_ygjw'>Recording</a> <br><br> <a href='https://drive.google.com/file/d/1jNlAMLXiINLVAz6RBqz_LZ1mwRm_l7UJ/view?usp=share_link'>Presentation</a> <br><br> <a href='https://gitlab.com/osucura/connect_osu'>Training Guide, Tutorial Code, and Data</a>
 ---
 
 <h3>Session Overview</h3>
