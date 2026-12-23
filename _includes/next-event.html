@@ -132,6 +132,10 @@
                 {% endif %}
             {% endif %}
 
+            {% if series_match and series.skip_dates contains day_date_str %}
+                {% assign series_match = false %}
+            {% endif %}
+
             {% if series_match %}
                 {% assign promo_key = series.key | append: '@' | append: day_date_str %}
                 {% if promoted_list contains promo_key %}

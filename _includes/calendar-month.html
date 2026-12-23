@@ -171,6 +171,14 @@
           {% endif %}
         {% endif %}
 
+        {% if series_match and series.skip_dates %}
+          {% assign skip_dd = '0' | append: d | slice: -2, 2 %}
+          {% assign skip_key = y | append: '-' | append: mm_padded | append: '-' | append: skip_dd %}
+          {% if series.skip_dates contains skip_key %}
+            {% assign series_match = false %}
+          {% endif %}
+        {% endif %}
+
         {% if series_match %}
           {% assign day_series = day_series | push: series %}
         {% endif %}

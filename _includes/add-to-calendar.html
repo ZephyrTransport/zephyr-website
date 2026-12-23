@@ -35,6 +35,9 @@
     include.rrule               optional recurrence rule value, no "RRULE:" prefix
                                  e.g. "FREQ=WEEKLY;INTERVAL=2"
     include.until               optional YYYY-MM-DD the recurrence stops after
+    include.skip_dates          optional list of quoted "YYYY-MM-DD" occurrences
+                                 to leave out of the recurrence. Applied to the
+                                 .ics only; the Google link carries just the rrule
     include.start_time          optional 24-hour local time, "HH:MM" (e.g. "14:00")
     include.duration_minutes    optional integer meeting length in minutes
     include.timezone            optional IANA zone, e.g. "America/New_York" --
@@ -316,7 +319,9 @@ DTEND;VALUE=DATE:{{ end_compact }}
 {% if cal_description %}DESCRIPTION:{{ ics_description }}
 {% endif %}{% if cal_place %}LOCATION:{{ cal_place }}
 {% endif %}{% if rrule_line != "" %}RRULE:{{ rrule_line }}
-{% endif %}URL:{{ cal_url }}
+{% for skip in include.skip_dates %}{% assign skip_compact = skip | replace: "-", "" %}{% if is_timed %}EXDATE;TZID={{ include.timezone }}:{{ skip_compact }}T{{ start_hour_str }}{{ start_min_str }}00
+{% else %}EXDATE;VALUE=DATE:{{ skip_compact }}
+{% endif %}{% endfor %}{% endif %}URL:{{ cal_url }}
 END:VEVENT
 END:VCALENDAR{% endcapture %}
 

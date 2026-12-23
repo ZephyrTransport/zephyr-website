@@ -8,6 +8,7 @@ cadence: monthly_nth_weekday
 weekday: 5
 nth: 1
 start_date: 2026-08-07
+skip_dates: ["2027-01-01"] # New Year's Day
 time: "2:15 - 2:45 PM Eastern (1:15 - 1:45 PM Central / 12:15 - 12:45 PM Mountain / 11:15 - 11:45 AM Pacific)"
 start_time: "14:15"
 duration_minutes: 30

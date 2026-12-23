@@ -81,6 +81,8 @@ collections:
 #                   other")
 #   end_date:       optional YYYY-MM-DD the series stops recurring after.
 #                   Omit for an ongoing series with no known end date.
+#   skip_dates:     optional list of occurrences that won't be held, e.g.
+#                   ["2027-01-01"]. Quote each date, zero-padded.
 #   time, place:    displayed on the series' own info page
 #   start_time, duration_minutes, timezone: optional, structured
 #                   companions to `time` used only to build a real
